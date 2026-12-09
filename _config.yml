@@ -1,0 +1,18 @@
+# ------------------------------------------------------------
+#  YOUR DETAILS  (edit the text inside the quotes)
+# ------------------------------------------------------------
+title: "Prakash"
+tagline: "Lecturer in [Your Subject]"
+institution: "[Your Institution]"
+department: "[Your Department]"
+email: "[your.email@example.edu]"
+office: "[Room / Building]"
+office_hours: "[e.g. Tuesdays 2–4 pm]"
+
+# ------------------------------------------------------------
+#  Site settings (you normally do not need to change these)
+# ------------------------------------------------------------
+lang: en
+exclude:
+  - HOW-TO-ADD-FILES.md
+  - README.md

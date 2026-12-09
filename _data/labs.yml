@@ -1,0 +1,18 @@
+# ============================================================
+#  LAB SHEETS
+#  1. Upload your PDF into the folder:  files/labs/
+#  2. Copy one of the blocks below, paste it at the bottom,
+#     and change the details. Keep the same spacing.
+#
+#  course: the course heading the file appears under
+#  title:  what students see
+#  file:   the exact file name you uploaded (or a full web link,
+#          e.g. a Google Drive link). Leave it out to show "Coming soon".
+#  date:   optional, written as YYYY-MM-DD
+#  note:   optional short note
+# ============================================================
+
+- course: "COURSE101 · Example Course"
+  title: "Lab 1: Getting set up"
+  file: "example-lab01.pdf"
+  date: 2027-01-15
